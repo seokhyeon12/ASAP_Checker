@@ -1,0 +1,23 @@
+{
+  "name": "primary",
+  "version": "1.0.0",
+  "description": "카카오 ASAP 참여 가능여부 확인기 - Kakao ASAP participation eligibility checker",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/seokhyeon12/ASAP_Checker.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/seokhyeon12/ASAP_Checker/issues"
+  },
+  "homepage": "https://github.com/seokhyeon12/ASAP_Checker#readme",
+  "dependencies": {
+    "@vercel/analytics": "^2.0.1"
+  }
+}
